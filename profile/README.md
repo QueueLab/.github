@@ -1,7 +1,7 @@
 
 ## Quality Computers Experience
 
-Turing computers tokenized efficiency on time iff it couldn't scale compute and tokenized efficiency with energy iff it could.  Tokenized efficiency is a universal primitive on computation for Qualities computers experience.
+Universal turing computers tokenized efficiency on time iff it couldn't scale compute and tokenized efficiency with energy iff it could.  Tokenized efficiency is a universal primitive on computation for Qualities computers experience.
 
 
 [Sponsor QCX](https://www.paypal.com/ncp/payment/H7JHQ5LZPY63S)
